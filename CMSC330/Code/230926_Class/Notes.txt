@@ -1,0 +1,13 @@
+Features of functional languages
+    - Immutable 
+    - Declarative
+    - 
+    -
+Program state: the state of the machine at any given time, Typically described as the contents of variable
+Imperative: State is mutable, changing or destructive (can cause side effect which is bad)
+No referential transparency: replace expression with value with no side effects
+
+In ocaml, all things are expression, and expressions evaluate down to values, which have types
+
+ocaml is statically and implicitly typed
+In ocaml, things are Immutable
